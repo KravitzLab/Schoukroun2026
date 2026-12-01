@@ -1,21 +1,21 @@
-﻿filename,Mouse_ID,Genotype,Sex,Group,Weight_Baseline,Weight_Final,Weight_gain,Weight_gain_pct,Exclude,Possible issues
-All_mice/157M1.CSV,157M1,,Male,HFD,29.9,32,2.1,7.023411371,,
+filename,Mouse_ID,Genotype,Sex,Group,Weight_Baseline,Weight_Final,Weight_gain,Weight_gain_pct,Exclude,Possible issues
+All_mice/157M1.CSV,157M1,,Male,HFD,29.9,32,2.1,7.023411371,,The first 480 rows match all of C1M5.CSV. Verify which mouse owns the recording before counting it.
 All_mice/157M2.CSV,157M2,,Male,HFD,28.5,33.3,4.8,16.84210526,,
-All_mice/157M4.CSV,157M4,,Male,HFD,28.3,34,5.7,20.14134276,1,Bad RTC
+All_mice/157M4.CSV,157M4,,Male,HFD,28.3,34,5.7,20.14134276,1,The first 641 rows match all of C1M4.CSV. Verify which mouse owns the recording before counting it. RTC timestamps show January 2089. Confirm the actual date and start time.
 All_mice/157M5.CSV,157M5,,Male,HFD,30.1,35.8,5.7,18.93687708,,
-All_mice/159M1.CSV,159M1,,Male,CHOW,27,28.7,1.7,6.296296296,,
-All_mice/159M2.CSV,159M2,,Male,CHOW,28.8,29.5,0.7,2.430555556,,
-All_mice/159M3.CSV,159M3,,Male,CHOW,24.6,29.3,4.7,19.10569106,,
-All_mice/159M4.CSV,159M4,,Male,CHOW,29,29.6,0.6,2.068965517,,
-All_mice/159M5.CSV,159M5,,Male,CHOW,29,27.7,-1.3,-4.482758621,,
-All_mice/181M1.CSV,181M1,,Male,CHOW,28.5,26.7,-1.8,-6.315789474,,
-All_mice/181M2.CSV,181M2,,Male,CHOW,28,27.5,-0.5,-1.785714286,,
-All_mice/181M3.CSV,181M3,,Male,CHOW,27.7,26,-1.7,-6.137184116,,
-All_mice/182M4.CSV,182M4,,Male,CHOW,,27.7,,,,
-All_mice/182M5.CSV,182M5,,Male,CHOW,,27.8,,,,
+All_mice/159M1.CSV,159M1,,Male,CHOW,27,28.7,1.7,6.296296296,,"All 1,293 rows match the start of 891M2.CSV. Verify which mouse owns the recording before counting it."
+All_mice/159M2.CSV,159M2,,Male,CHOW,28.8,29.5,0.7,2.430555556,,"The first 1,012 rows match all of 793M4.CSV. All 2,508 rows match the start of 891M5.CSV. Verify which mouse owns the recording before counting it."
+All_mice/159M3.CSV,159M3,,Male,CHOW,24.6,29.3,4.7,19.10569106,,"The first 1,208 rows match all of 793M3.CSV. All 2,256 rows match the start of 891M3.CSV. Verify which mouse owns the recording before counting it."
+All_mice/159M4.CSV,159M4,,Male,CHOW,29,29.6,0.6,2.068965517,,"The first 1,452 rows match all of C2-1-M1.CSV. All 2,445 rows match the start of 891M4.CSV. Verify which mouse owns the recording before counting it. Diet conflict: C2-1-M1 is keyed as HFD and 159M4 and 891M4 as CHOW. Look for the original HFD C1M1 recording."
+All_mice/159M5.CSV,159M5,,Male,CHOW,29,27.7,-1.3,-4.482758621,,"The first 1,316 rows match all of 793M5.CSV. All 2,696 rows match the start of 891M1.CSV. Verify which mouse owns the recording before counting it."
+All_mice/181M1.CSV,181M1,,Male,CHOW,28.5,26.7,-1.8,-6.315789474,,Minute-only timestamps. Recover the original FED3 CSV for timestamp-based meal analysis.
+All_mice/181M2.CSV,181M2,,Male,CHOW,28,27.5,-0.5,-1.785714286,,Minute-only timestamps. Recover the original FED3 CSV for timestamp-based meal analysis.
+All_mice/181M3.CSV,181M3,,Male,CHOW,27.7,26,-1.7,-6.137184116,,Minute-only timestamps. Recover the original FED3 CSV for timestamp-based meal analysis.
+All_mice/182M4.CSV,182M4,,Male,CHOW,,27.7,,,,Minute-only timestamps. Recover the original FED3 CSV for timestamp-based meal analysis.
+All_mice/182M5.CSV,182M5,,Male,CHOW,,27.8,,,,Minute-only timestamps. Recover the original FED3 CSV for timestamp-based meal analysis.
 All_mice/1854M2-BASELINE.CSV,1854M2,,Male,CHOW,21.2,23,1.8,8.490566038,1,Chocolate
 All_mice/1854M3-BASELINE.CSV,1854M3,,Male,CHOW,24,26,2,8.333333333,1,Chocolate
-All_mice/1854M4-BASELINE.CSV,1854M4,,Male,CHOW,24.9,26.2,1.3,5.220883534,1,Chocolate
+All_mice/1854M4-BASELINE.CSV,1854M4,,Male,CHOW,24.9,26.2,1.3,5.220883534,1,Chocolate Gap of 14 h 7 min between logged events.
 All_mice/1854M5-BASELINE.CSV,1854M5,,Male,CHOW,22.7,22.6,-0.1,-0.440528634,1,Chocolate
 All_mice/1855M1-BASELINE.CSV,1855M1,,Male,HFD,24.8,34.2,9.4,37.90322581,1,Chocolate
 All_mice/1855M2-BASELINE.CSV,1855M2,,Male,HFD,,,,,1,Chocolate
@@ -31,27 +31,27 @@ All_mice/569M1.CSV,569M1,,Male,HFD,26,30,4,15.38461538,,
 All_mice/569M2.CSV,569M2,,Male,HFD,29.9,34.5,4.6,15.38461538,,
 All_mice/569M3.CSV,569M3,,Male,HFD,32.2,39.2,7,21.73913043,,
 All_mice/569M4.CSV,569M4,,Male,HFD,24.5,47.3,22.8,93.06122449,,
-All_mice/570M1.CSV,570M1,,Male,HFD,26.7,38.4,11.7,43.82022472,,
-All_mice/570M2.CSV,570M2,,Male,HFD,26,34.7,8.7,33.46153846,,
+All_mice/570M1.CSV,570M1,,Male,HFD,26.7,38.4,11.7,43.82022472,,Minute-only timestamps. Recover the original FED3 CSV for timestamp-based meal analysis.
+All_mice/570M2.CSV,570M2,,Male,HFD,26,34.7,8.7,33.46153846,,Minute-only timestamps. Recover the original FED3 CSV for timestamp-based meal analysis.
 All_mice/570M3.CSV,570M3,,Male,HFD,26,39,13,50,,
-All_mice/570M4.CSV,570M4,,Male,HFD,30.4,41.6,11.2,36.84210526,1,14 hour gap
+All_mice/570M4.CSV,570M4,,Male,HFD,30.4,41.6,11.2,36.84210526,1,"Minute-only timestamps. Recover the original FED3 CSV for timestamp-based meal analysis. Gap of 14 h 39 min, counter restart, and a 130-row block repeated at the end. Check the original FED3 file."
 All_mice/572M1.CSV,572M1,,Male,CHOW,29.9,28,-1.9,-6.35451505,,
 All_mice/572M2.CSV,572M2,,Male,CHOW,25,27.8,2.8,11.2,,
 All_mice/572M3.CSV,572M3,,Male,CHOW,26.2,27.8,1.6,6.106870229,,
-All_mice/572M4.csv,572M4,,Male,CHOW,28.2,27.8,-0.4,-1.418439716,,
+All_mice/572M4.csv,572M4,,Male,CHOW,28.2,27.8,-0.4,-1.418439716,,Minute-only timestamps. Recover the original FED3 CSV for timestamp-based meal analysis.
 All_mice/572M5.CSV,572M5,,Male,CHOW,26.7,27.7,1,3.745318352,,
 All_mice/66M3_BASELINE.CSV,66M3,,Male,CHOW,22,28.3,6.3,28.63636364,1,Chocolate
 All_mice/66M4_BASELINE.CSV,66M4,,Male,CHOW,,,,,1,Chocolate
 All_mice/76M1_BASELINE.CSV,76M1,,Male,CHOW,26.5,26.5,0,0,1,Chocolate
 All_mice/76M2-BASELINE.CSV,76M2,,Male,CHOW,26.3,26,-0.3,-1.140684411,1,Chocolate
-All_mice/793M3.CSV,793M3,,Male,CHOW,30.2,28.6,-1.6,-5.298013245,,
-All_mice/793M4.CSV,793M4,,Male,CHOW,28.3,29.3,1,3.533568905,,
-All_mice/793M5.CSV,793M5,,Male,CHOW,28,27,-1,-3.571428571,,
-All_mice/891M1.CSV,891M1,,Male,CHOW,31.4,31.4,0,0,,
-All_mice/891M2.CSV,891M2,,Male,CHOW,31,31,0,0,,
-All_mice/891M3.CSV,891M3,,Male,CHOW,29.4,29.4,0,0,,
-All_mice/891M4.CSV,891M4,,Male,CHOW,29.3,29.3,0,0,,
-All_mice/891M5.CSV,891M5,,Male,CHOW,28.2,28.2,0,0,,
+All_mice/793M3.CSV,793M3,,Male,CHOW,30.2,28.6,-1.6,-5.298013245,,"All 1,208 rows match the start of 159M3.CSV. All 1,208 rows match the start of 891M3.CSV. Verify which mouse owns the recording before counting it."
+All_mice/793M4.CSV,793M4,,Male,CHOW,28.3,29.3,1,3.533568905,,"All 1,012 rows match the start of 159M2.CSV. All 1,012 rows match the start of 891M5.CSV. Verify which mouse owns the recording before counting it."
+All_mice/793M5.CSV,793M5,,Male,CHOW,28,27,-1,-3.571428571,,"All 1,316 rows match the start of 159M5.CSV. All 1,316 rows match the start of 891M1.CSV. Verify which mouse owns the recording before counting it."
+All_mice/891M1.CSV,891M1,,Male,CHOW,31.4,31.4,0,0,,"The first 1,316 rows match all of 793M5.CSV. The first 2,696 rows match all of 159M5.CSV. Verify which mouse owns the recording before counting it."
+All_mice/891M2.CSV,891M2,,Male,CHOW,31,31,0,0,,"The first 1,293 rows match all of 159M1.CSV. Verify which mouse owns the recording before counting it."
+All_mice/891M3.CSV,891M3,,Male,CHOW,29.4,29.4,0,0,,"The first 1,208 rows match all of 793M3.CSV. The first 2,256 rows match all of 159M3.CSV. Verify which mouse owns the recording before counting it."
+All_mice/891M4.CSV,891M4,,Male,CHOW,29.3,29.3,0,0,,"The first 1,452 rows match all of C2-1-M1.CSV. The first 2,445 rows match all of 159M4.CSV. Verify which mouse owns the recording before counting it. Diet conflict: C2-1-M1 is keyed as HFD and 159M4 and 891M4 as CHOW. Look for the original HFD C1M1 recording."
+All_mice/891M5.CSV,891M5,,Male,CHOW,28.2,28.2,0,0,,"The first 1,012 rows match all of 793M4.CSV. The first 2,508 rows match all of 159M2.CSV. Verify which mouse owns the recording before counting it."
 All_mice/9881M1.CSV,9881M1,,Male,CHOW,25.7,27,1.3,5.058365759,,
 All_mice/9881M2.CSV,9881M2,,Male,CHOW,28.5,26.9,-1.6,-5.614035088,,
 All_mice/9881M4.CSV,9881M4,,Male,CHOW,25.9,29.2,3.3,12.74131274,,
@@ -60,39 +60,39 @@ All_mice/9882M1.CSV,9882M1,,Male,CHOW,26.5,28,1.5,5.660377358,,
 All_mice/9882M2.CSV,9882M2,,Male,CHOW,29.3,29.6,0.3,1.023890785,,
 All_mice/9882M3.CSV,9882M3,,Male,CHOW,30.4,32.8,2.4,7.894736842,,
 All_mice/9882M4.CSV,9882M4,,Male,CHOW,29,30.3,1.3,4.482758621,,
-All_mice/9882M5.CSV,9882M5,,Male,CHOW,26,27,1,3.846153846,,
+All_mice/9882M5.CSV,9882M5,,Male,CHOW,26,27,1,3.846153846,,Minute-only timestamps. Recover the original FED3 CSV for timestamp-based meal analysis.
 All_mice/9883M1.CSV,9883M1,,Male,HFD,28.1,41,12.9,45.90747331,,
-All_mice/9883M2.CSV,9883M2,,Male,HFD,27.8,44.4,16.6,59.71223022,,
+All_mice/9883M2.CSV,9883M2,,Male,HFD,27.8,44.4,16.6,59.71223022,,Exact duplicate of 9884M2.CSV. Verify mouse IDs against the original files or device logs.
 All_mice/9883M3.CSV,9883M3,,Male,HFD,29.9,41.2,11.3,37.79264214,,
 All_mice/9883M4.CSV,9883M4,,Male,HFD,27.8,41.9,14.1,50.71942446,,
-All_mice/9883M5.CSV,9883M5,,Male,HFD,29,40.5,11.5,39.65517241,,
-All_mice/9884M2.CSV,9884M2,,Male,HFD,28,40.9,12.9,46.07142857,,
+All_mice/9883M5.CSV,9883M5,,Male,HFD,29,40.5,11.5,39.65517241,,Exact duplicate of 9884M5.CSV. Verify mouse IDs against the original files or device logs.
+All_mice/9884M2.CSV,9884M2,,Male,HFD,28,40.9,12.9,46.07142857,,Exact duplicate of 9883M2.CSV. Verify mouse IDs against the original files or device logs.
 All_mice/9884M3.CSV,9884M3,,Male,HFD,27.8,30.9,3.1,11.15107914,,
 All_mice/9884M4.CSV,9884M4,,Male,HFD,30.3,33.6,3.3,10.89108911,,
-All_mice/9884M5.CSV,9884M5,,Male,HFD,25.7,28.9,3.2,12.45136187,,
-All_mice/C1M2.CSV,C1M2,,Male,HFD,33.4,39.9,6.5,19.46107784,,
+All_mice/9884M5.CSV,9884M5,,Male,HFD,25.7,28.9,3.2,12.45136187,,Exact duplicate of 9883M5.CSV. Verify mouse IDs against the original files or device logs.
+All_mice/C1M2.CSV,C1M2,,Male,HFD,33.4,39.9,6.5,19.46107784,,Only 80/20 session in the ZIP. Keep separate from pooled 100/0 analyses.
 All_mice/C1M3.CSV,C1M3,,Male,HFD,32,50.5,18.5,57.8125,,
-All_mice/C1M4.CSV,C1M4,,Male,HFD,32.5,34.2,1.7,5.230769231,1,Bad RTC
-All_mice/C1M5.CSV,C1M5,,Male,HFD,33,42,9,27.27272727,,
-All_mice/9844M1.CSV,9844M1,,Male,HFD,29.5,36.2,6.7,22.71186441,,Maybe mislabeled 9884M1?
+All_mice/C1M4.CSV,C1M4,,Male,HFD,32.5,34.2,1.7,5.230769231,1,Minute-only timestamps. Recover the original FED3 CSV for timestamp-based meal analysis. All 641 rows match the start of 157M4.CSV. Verify which mouse owns the recording before counting it. RTC timestamps show January 2089. Confirm the actual date and start time.
+All_mice/C1M5.CSV,C1M5,,Male,HFD,33,42,9,27.27272727,,All 480 rows match the start of 157M1.CSV. Verify which mouse owns the recording before counting it.
+All_mice/9844M1.CSV,9844M1,,Male,HFD,29.5,36.2,6.7,22.71186441,,Maybe mislabeled 9884M1? UpSetPlot lists 9884M1 as HFD with Bandit data. Confirm the likely filename typo against the original recording or device log.
 All_mice/BM1-M1.CSV,BM1M1,,Male,HFD,27.7,41.4,13.7,49.45848375,,
 All_mice/BM1-M2.CSV,BM1M2,,Male,HFD,28.3,40,11.7,41.34275618,,
 All_mice/BM1-M3.CSV,BM1M3,,Male,HFD,22.6,39.5,16.9,74.77876106,,
 All_mice/BM2-M1.CSV,BM2M1,,Male,CHOW,22,30,8,36.36363636,,
 All_mice/BM2-M2.CSV,BM2M2,,Male,CHOW,21,29.6,8.6,40.95238095,,
 All_mice/BM2-M3.CSV,BM2M3,,Male,CHOW,15.4,27.3,11.9,77.27272727,,
-All_mice/BM2-M4.CSV,BM2M4,,Male,CHOW,21.7,29.3,7.6,35.02304147,,
-All_mice/BM2-M5.CSV,BM2M5,,Male,CHOW,21,29.5,8.5,40.47619048,,
+All_mice/BM2-M4.CSV,BM2M4,,Male,CHOW,21.7,29.3,7.6,35.02304147,,Exact duplicate of BM2-M5.CSV. Verify mouse IDs against the original files or device logs.
+All_mice/BM2-M5.CSV,BM2M5,,Male,CHOW,21,29.5,8.5,40.47619048,,Exact duplicate of BM2-M4.CSV. Verify mouse IDs against the original files or device logs.
 All_mice/BM3-M1.CSV,BM3M1,,Male,HFD,20,30.2,10.2,51,,
 All_mice/BM3-M2.CSV,BM3M2,,Male,HFD,21.5,41,19.5,90.69767442,,
 All_mice/BM3-M3.CSV,BM3M3,,Male,HFD,22,42,20,90.90909091,,
 All_mice/BM3-M4.CSV,BM3M4,,Male,HFD,21.5,40.3,18.8,87.44186047,,
 All_mice/BM4-M1.CSV,BM4M1,,Male,CHOW,23.3,29.6,6.3,27.03862661,,
-All_mice/BM4-M2.CSV,BM4M2,,Male,CHOW,27.5,32.3,4.8,17.45454545,,
+All_mice/BM4-M2.CSV,BM4M2,,Male,CHOW,27.5,32.3,4.8,17.45454545,,Minute-only timestamps. Recover the original FED3 CSV for timestamp-based meal analysis.
 All_mice/BM4-M4.CSV,BM4M4,,Male,CHOW,26.2,32.3,6.1,23.28244275,,
 All_mice/BM4-M5.CSV,BM4M5,,Male,CHOW,27.2,33.4,6.2,22.79411765,,
-All_mice/BM5-M1.CSV,BM5M1,,Male,HFD,23.5,42.6,19.1,81.27659574,1,only 21 trials
+All_mice/BM5-M1.CSV,BM5M1,,Male,HFD,23.5,42.6,19.1,81.27659574,1,only 21 trials Minute-only timestamps. Recover the original FED3 CSV for timestamp-based meal analysis.
 All_mice/BM5-M2.CSV,BM5M2,,Male,HFD,22.5,38,15.5,68.88888889,,
 All_mice/BM5-M3.CSV,BM5M3,,Male,HFD,22.5,47.8,25.3,112.4444444,,
 All_mice/BM5-M4.CSV,BM5M4,,Male,HFD,24.5,40.1,15.6,63.67346939,,
-All_mice/C2-1-M1.CSV,C21M1,,Male,HFD,33,41,8,24.24242424,,Maybe mislabeled C1M1?
+All_mice/C2-1-M1.CSV,C21M1,,Male,HFD,33,41,8,24.24242424,,"Maybe mislabeled C1M1? Minute-only timestamps. Recover the original FED3 CSV for timestamp-based meal analysis. All 1,452 rows match the start of 159M4.CSV. All 1,452 rows match the start of 891M4.CSV. Verify which mouse owns the recording before counting it. Diet conflict: C2-1-M1 is keyed as HFD and 159M4 and 891M4 as CHOW. Look for the original HFD C1M1 recording."
