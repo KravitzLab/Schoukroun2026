@@ -1,3 +1,3 @@
 Pokes,Model,Test,Estimate,CI_low,CI_high,Chi2,df,p,Stars
-All pokes,"LMM, random intercept per mouse, n=79, obs=1892","Diet (HFD - Chow, averaged over the 24 h)",-10.046285287614495,-11.88522373666822,-8.20734683856077,70.55627080997874,1,4.4732342537663984e-17,***
-All pokes,"LMM, random intercept per mouse, n=79, obs=1892",Diet x Hour (do the 24 h profiles differ in shape?),,,,31.072429467261827,23,0.12102406874641922,ns
+All pokes,"LMM, random intercept per mouse, n=79, obs=1894","Diet (HFD - Chow, averaged over the 24 h)",-7.928569205213132,-9.987169748293656,-5.869968662132609,42.91814718648311,1,5.707872188559787e-11,***
+All pokes,"LMM, random intercept per mouse, n=79, obs=1894",Diet x Hour (do the 24 h profiles differ in shape?),,,,36.684523797477596,23,0.03507269482341993,*

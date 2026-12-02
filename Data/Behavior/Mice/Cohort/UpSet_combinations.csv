@@ -1,4 +1,5 @@
 Experiments,Chow,HFD,total
-Bandit + PR,26,28,54
+Bandit + PR,23,24,47
 Bandit + PR + Photometry + Pavlovian,13,13,26
-Bandit + Photometry,14,10,24
+Bandit + Photometry,13,10,23
+PR,4,4,8
