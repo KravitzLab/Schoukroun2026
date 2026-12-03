@@ -1,5 +1,5 @@
 Parameter,Coefficient (Beta),Std Error,z value,p-value,95% CI Lower,95% CI Upper,N_mice,N_obs
-"Baseline Weight (Chow, Wk 0)",25.6184,0.5053,50.7033,< 0.001,24.6281,26.6087,125,826
-Group Effect (HFD offset at Wk 0),0.1293,0.7279,0.1777,0.8590,-1.2973,1.556,125,826
-Time Effect (Slope for Chow),0.3114,0.0453,6.8748,< 0.001,0.2226,0.4002,125,826
-Interaction Effect (HFD vs Chow rate difference),1.1539,0.0651,17.7242,< 0.001,1.0263,1.2815,125,826
+"Baseline Weight (Chow, Wk 0)",26.0985,0.4998,52.2143,< 0.001,25.1188,27.0782,125,826
+Group Effect (HFD offset at Wk 0),0.4166,0.7199,0.5786,0.5628,-0.9945,1.8276,125,826
+Time Effect (Slope for Chow),0.2531,0.047,5.3841,< 0.001,0.1609,0.3452,125,826
+Interaction Effect (HFD vs Chow rate difference),1.2176,0.0676,18.0244,< 0.001,1.0852,1.35,125,826
