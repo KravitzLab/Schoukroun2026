@@ -1,0 +1,3 @@
+Score,AUC humans,AUC 95% CI,"p (permutation, one-sided)"
+Engagement alone,0.6588235294117647,"[0.48, 0.82]",0.04397801099450275
+Poke rate alone,0.6494117647058824,"[0.47, 0.81]",0.05347326336831584
