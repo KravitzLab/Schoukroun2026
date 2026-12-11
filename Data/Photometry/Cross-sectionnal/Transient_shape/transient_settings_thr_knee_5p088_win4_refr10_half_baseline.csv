@@ -1,0 +1,2 @@
+Threshold_Z,Threshold_source,Refractory_s,Window_s,Baseline_from_s,Baseline_to_s,Half_max_reference,Height_min,Prominence_cap,N_size_classes,Size_class_limits_Z,Excluded_files
+5.087575267515224,knee,10.0,4,-2.0,-1.0,baseline,,60,3,0.734;7.922;13.572;54.729,
