@@ -1,0 +1,4 @@
+Test,LR,df,p
+Interaction Diet×Class,21.147995655419777,1,4.2514567287765814e-06
+Main Diet (given Class),0.0,1,1.0
+Main Class (given Diet),143.8975094566303,1,0.0
