@@ -1,0 +1,2 @@
+N_events,N_draws,N_boot,N_perm,Draws_per_resample,Plateau_pct,Amplitude,Prominence_min,Prominence_cap,Max_speed,Seed,Excluded_files
+500,2000,2000,2000,10,5-95,prominence,1.0,50.0,50,42,
