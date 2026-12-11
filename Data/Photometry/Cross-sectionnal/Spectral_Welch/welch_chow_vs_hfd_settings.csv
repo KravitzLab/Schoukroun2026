@@ -1,0 +1,2 @@
+Signal,Time_min_s,Time_max_s,Welch_window_s,Welch_overlap,Welch_window,Detrend,Freq_min_Hz,Freq_max_Hz,Band_edges_Hz,Speed_filter,Excluded_files
+Fluorescence_Corrected_Z,100,1800,60,0.5,hann,constant,0.01,5.0,0.01;0.03;0.1;0.3;1;5,none,
