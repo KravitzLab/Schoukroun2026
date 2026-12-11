@@ -1,0 +1,5 @@
+Category,Measure,Label,N_Chow,N_HFD,Value,CI95_low,CI95_high,Test,p_value,Stars,At_size_Z,Mean_Chow,SEM_Chow,Mean_HFD,SEM_HFD,t_stat,df,Cohen_d
+Rank_ordered_ratio,plateau_ratio,"HFD / Chow, median ratio over ranks 5-95 %",18,14,0.8257579556025509,0.7357608686060964,0.9321347023617816,"permutation of diet labels between mice (two-sided, log ratio)",0.0044977511244377,**,,,,,,,,
+Rank_ordered_ratio,plateau_slope,Slope of the ratio over the plateau (per 100 % of ranks; 0 = flat),18,14,-0.2413953187254697,-0.3905731924795086,-0.0779877951308907,permutation of diet labels between mice (two-sided),0.0499750124937531,*,,,,,,,,
+Rank_ordered_ratio,KS_D,KS distance between the cumulative curves,18,14,0.0848339863112389,,,permutation of diet labels between mice (one-sided),0.0044977511244377,**,3.248659905670897,,,,,,,
+Rank_ordered_ratio,AUC_cumulative,"Area under the cumulative curve (%, higher = smaller peaks)",18,14,,,,Welch t-test,0.0016370950866386,**,,68.24126607118532,0.779454901716115,72.7541819617916,1.0197976063025282,3.5159252863682275,25.873226881573864,1.2761256222540869
